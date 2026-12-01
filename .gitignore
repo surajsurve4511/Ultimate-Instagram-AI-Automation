@@ -1,0 +1,18 @@
+# Secrets & Environment
+.env
+.env.*
+!src/config/.env.example
+
+# Python & Logs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+logs/
+*.log
+*.db
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
